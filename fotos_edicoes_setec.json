@@ -1,0 +1,94 @@
+{
+  "edicoes": [
+    {
+      "id": "XVI",
+      "ano": 2026,
+      "titulo": "SeTEC XVI",
+      "descricao": "Uma edição inesquecível!",
+      "capa": {
+        "url": "./assets/imagens/capa_XVI.JPG",
+        "alt": "Fotografia de destaque da SeTEC XVI"
+      },
+      "imagens": [
+        {
+            "url": "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XVI/TETO/IMG_9259.JPG",
+            "categoria": "palestras"
+        },
+        {
+            "url": "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XVI/TETO/IMG_9260.JPG",
+            "categoria": ""
+        }
+      ]
+    },
+    {
+      "id": "XV",
+      "ano": 2025,
+      "titulo": "SeTEC XV",
+      "descricao": "Uma edição inesquecível!",
+      "capa": {
+        "url": "./assets/imagens/capa_XV.jpg",
+        "alt": "Fotografia de destaque da SeTEC XV"
+      },
+      "imagens": [
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/20250915_124502.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_6975.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7089.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7099.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7148.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7155.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7159.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7168.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7174.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7182.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7190.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7227.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7265.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7276.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7337.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7356.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7379.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7417.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7420.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7432.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7458.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7464.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7480.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7491.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7508.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7536.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7549.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7612.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7614.jpg",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XV/IMG_7622.jpg"
+      ]
+    },
+    {
+      "id": "XIV",
+      "ano": 2024,
+      "titulo": "SeTEC XIV",
+      "descricao": "Uma edição inesquecível!",
+      "capa": {
+        "url": "./assets/imagens/capa_XIV.JPG",
+        "alt": "Fotografia de destaque da SeTEC XIV"
+      },
+      "imagens": [
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/C%C3%B3pia%20de%20IMG_1526.JPG",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/C%C3%B3pia%20de%20IMG_1528.JPG",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_1693.HEIC", 
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5046.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5052.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5246.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5247.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5293.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5295.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5316.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5332.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5475.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5525.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5532.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5533.HEIC",
+        "https://kuusd65orasjele9.public.blob.vercel-storage.com/edicoes/SeTEC%20XIV/IMG_5536.HEIC"
+      ]
+    }
+  ]
+}
