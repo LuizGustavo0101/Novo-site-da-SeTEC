@@ -445,11 +445,29 @@ function restaurarEstado() {
         localStorage.getItem(STORAGE_KEYS.quantidade)
     );
 
+    // Verifica se o usuário veio de uma edição específica da página principal
+    const tituloSelecionado = localStorage.getItem(
+        "setec_edicaoTituloSelecionado"
+    );
+
+    const indicePorTitulo = tituloSelecionado
+        ? edicoes.findIndex(edicao => edicao.titulo === tituloSelecionado)
+        : -1;
+
+    // Se veio de uma edição específica, ela tem prioridade.
+    // Caso contrário, mantém a última edição salva.
     const indiceSalvo = edicoes.findIndex(
         edicao => edicao.id === edicaoSalva
     );
 
-    estado.indiceEdicao = indiceSalvo >= 0 ? indiceSalvo : 0;
+    estado.indiceEdicao = indicePorTitulo >= 0
+        ? indicePorTitulo
+        : indiceSalvo >= 0
+            ? indiceSalvo
+            : 0;
+
+    // Limpa a seleção temporária para não interferir nas próximas visitas
+    localStorage.removeItem("setec_edicaoTituloSelecionado");
 
     const categoriasValidas = [
         "todas",
