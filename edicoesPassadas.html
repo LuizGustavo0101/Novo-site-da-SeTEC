@@ -25,7 +25,7 @@
         <meta name="twitter:image" content="https://www.setecpoli.com.br/assets/imagens/logo_setec_roxa.png">
 
         <link rel="stylesheet" href="./styles/edicoesPassadasStyles/edicoesStyles.css">
-        <script src="./script/edicoesScript.js"></script>
+        <script src="./script/edicoesScript.js" defer></script>
     </head>
 
     <body>
@@ -70,7 +70,83 @@
             </div>
         </header>
 
+        <main id="paginaEdicoes">
+            <section id="secaoEdicoes">
+                <div class="tituloSecaoEdicoes">
+                    <h2>EDIÇÕES PASSADAS</h2>
+                    <p>Conheça um pouco da história das últimas edições da SeTEC.</p>
+                </div>
 
+                <div id="carrosselEdicoes">
+                    <button id="edicaoAnterior" aria-label="Edição anterior">
+                        &#10094;
+                    </button>
+
+                    <div id="containerCarrossel"></div>
+
+                    <button id="proximaEdicao" aria-label="Próxima edição">
+                        &#10095;
+                    </button>
+                </div>
+            </section>
+
+            <section id="secaoGaleria">
+                <div class="tituloGaleria">
+                    <h2>Navegue pelas categorias</h2>
+                </div>
+
+                <div id="categoriasGaleria">
+                    <button class="categoria ativa" data-categoria="todas">
+                        Todas
+                    </button>
+
+                    <button class="categoria" data-categoria="palestras">
+                        Palestras
+                    </button>
+
+                    <button class="categoria" data-categoria="workshops">
+                        Workshops
+                    </button>
+
+                    <button class="categoria" data-categoria="visitasTecnicas">
+                        Visitas Técnicas
+                    </button>
+
+                    <button class="categoria" data-categoria="empresas">
+                        Empresas e Patrocinadores
+                    </button>
+
+                    <button class="categoria" data-categoria="momentos">
+                        Momentos da Edição
+                    </button>
+                </div>
+
+                <div id="galeriaImagens">
+                    <!-- Fotografias inseridas progressivamente pelo JavaScript -->
+                </div>
+
+                <button id="verMais" type="button" hidden>
+                    VER MAIS FOTOS
+                </button>
+
+            </section>
+
+            <section id="secaoEmpresas">
+                <div class="tituloEmpresas">
+                    <h2>Empresas que fizeram parte da SeTEC</h2>
+                    <p>
+                        Confira as fotos das nossas empresas parceiras
+                        nas edições anteriores.
+                    </p>
+                </div>
+
+                <div id="carrosselEmpresas">
+                    <div id="containerEmpresas">
+                        <!-- Empresas inseridas pelo JavaScript -->
+                    </div>
+                </div>
+            </section>
+        </main>
 
         <footer>
             <div class="rodape">

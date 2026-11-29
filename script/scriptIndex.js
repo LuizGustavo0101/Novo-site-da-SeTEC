@@ -84,19 +84,3 @@ function abrirInta(){
     document.querySelector("#fundoPopup2").style.display = "none";
     window.location.href = 'https://www.instagram.com/setecpoli/';
 }
-
-function abrirFotosSetecXVI(cards){
-    switch(cards){
-        case 'card1':
-            window.location.href = "https://drive.google.com/drive/folders/1KDG2h0eKxchP-Qu--3k8ojBE4VBxrdnh?usp=drive_link"
-            break
-        case 'card2':
-            window.location.href = "https://drive.google.com/drive/folders/1jtgPMGV7dEYnMLSh-DFulTURWlrGcmh5?usp=drive_link"
-            break
-        case 'card3':
-            window.location.href = "https://drive.google.com/drive/folders/1fTTHiDZs9dxBryUeOoevJ-fvAuERd1Kh?usp=drive_link"
-            break
-        default:
-            console.log("Erro ao abrir o google drive")
-    }
-}

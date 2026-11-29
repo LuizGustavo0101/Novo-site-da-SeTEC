@@ -52,6 +52,7 @@ $corfundo: #F4ECFA;
 }
 
 *{
+    box-sizing: border-box;
     border: 0;
     padding: 0;
     margin: 0;
@@ -358,9 +359,636 @@ header {
     }
 }
 
+#paginaEdicoes{
+    margin-top: 70px;
+
+    #secaoEdicoes {
+        position: relative;
+        width: 100%;
+        min-height: 650px;
+        padding: 75px 5% 85px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+
+        background: #f4ecfa;
+
+        .tituloSecaoEdicoes {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 12px;
+
+            h2 {
+                color: $roxoEscuro;
+                font-size: clamp(28px, 3.5vw, 42px);
+                font-weight: 800;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                margin: 0;
+            }
+
+            p {
+                color: $roxoNormal;
+                font-size: 16px;
+                line-height: 1.6;
+                max-width: 650px;
+                margin: 12px auto 0;
+            }
+        }
+
+        #carrosselEdicoes {
+            width: 100%;
+            max-width: 1200px;
+            min-height: 420px;
+            margin: 20px auto 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        #containerCarrossel {
+            width: 100%;
+            max-width: 900px;
+            height: 390px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            isolation: isolate;
+        }
+
+        .cardEdicao {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 70%;
+            max-width: 700px;
+            height: 350px;
+            border: 3px solid #fff;
+            border-radius: 24px;
+            overflow: hidden;
+            background-color: $roxoEscuro;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            box-shadow: 0 12px 35px rgba(53, 26, 74, .22);
+            transform: translate(-50%, -50%);
+            transition:
+                transform .45s ease,
+                opacity .45s ease,
+                filter .45s ease
+            ;
+
+            .conteudoCardEdicao {
+                width: 100%;
+                height: 100%;
+                padding: 38px 42px;
+
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                justify-content: center;
+
+                color: #fff;
+
+                .numeroEdicao {
+                    color: $amarelo;
+                    font-size: 17px;
+                    font-weight: 800;
+                    text-transform: uppercase;
+                    letter-spacing: 1.5px;
+                    margin-bottom: 10px;
+                }
+
+                h3 {
+                    color: #fff;
+                    font-size: clamp(38px, 5vw, 58px);
+                    line-height: 1;
+                    font-weight: 800;
+                    margin: 0 0 18px;
+                }
+
+                p {
+                    max-width: 450px;
+                    color: #fff;
+                    font-size: 15px;
+                    line-height: 1.7;
+                    margin: 0;
+                }
+
+                .indicadorEdicao {
+                    position: absolute;
+                    right: 28px;
+                    bottom: 24px;
+
+                    color: #fff;
+                    font-size: 15px;
+                    font-weight: 700;
+                    letter-spacing: 1px;
+                }
+            }
+
+            &.ativa {
+                z-index: 3;
+                opacity: 1;
+                filter: none;
+                transform: translate(-50%, -50%) scale(1);
+            }
+
+            &.anterior {
+                z-index: 2;
+                opacity: .55;
+                filter: saturate(.75);
+                transform: translate(-83%, -50%) scale(.82);
+                pointer-events: none;
+            }
+
+            &.proxima {
+                z-index: 2;
+                opacity: .55;
+                filter: saturate(.75);
+                transform: translate(-17%, -50%) scale(.82);
+                pointer-events: none;
+            }
+        }
+
+        #edicaoAnterior,
+        #proximaEdicao {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+
+            width: 52px;
+            height: 52px;
+            border: none;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #fff;
+            color: $roxoEscuro;
+            font-size: 27px;
+            font-weight: 800;
+
+            box-shadow: 0 4px 15px rgba(53, 26, 74, .18);
+            cursor: pointer;
+            transition: .25s ease;
+
+            &:hover {
+                background: $amarelo;
+                transform: translateY(-50%) scale(1.08);
+            }
+
+            &[hidden] {
+                display: none !important;
+            }
+        }
+
+        #edicaoAnterior {
+            left: 2%;
+        }
+
+        #proximaEdicao {
+            right: 2%;
+        }
+
+        .erroCarrossel {
+            width: 100%;
+            padding: 25px;
+            color: $roxoEscuro;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: center;
+        }
+    }
+
+    #secaoGaleria {
+        width: 100%;
+        padding: 75px 8%;
+        background-color: $corfundo;
+
+        .tituloGaleria {
+            text-align: center;
+            margin-bottom: 35px;
+
+            h2 {
+                color: $roxoPoucoEscuro;
+                font-size: 26px;
+                font-weight: 800;
+            }
+        }
+
+        #categoriasGaleria {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+
+            .categoria {
+                padding: 10px 20px;
+                border: 1px solid $roxoPoucoEscuro;
+                border-radius: 30px;
+
+                background-color: transparent;
+                color: $roxoPoucoEscuro;
+
+                font-size: 12px;
+                font-weight: 700;
+
+                cursor: pointer;
+                transition: .3s;
+
+                &:hover{
+                    cursor: pointer;
+                }
+
+                &.ativa {
+                    background-color: $amarelo;
+                    color: $roxoPoucoEscuro;
+                    border: 0;
+                    border-bottom:  1px solid $roxoPoucoEscuro;
+                }
+            }
+        }
+
+        #galeriaImagens {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+
+            width: 100%;
+            max-width: 1250px;
+            margin: 0 auto;
+
+            .cardImagemGaleria {
+                width: 100%;
+                aspect-ratio: 4 / 3;
+                overflow: hidden;
+                border-radius: 12px;
+                background-color: $amareloPastel;
+
+                img {
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform .4s ease;
+
+                    &:hover {
+                        transform: scale(1.06);
+                    }
+                }
+            }
+        }
+
+        #verMais {
+            display: block;
+            margin: 40px auto 0;
+            padding: 13px 35px;
+
+            background-color: $roxoPoucoEscuro;
+            color: white;
+
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 13px;
+
+            cursor: pointer;
+            transition: .3s;
+
+            &:hover {
+                background-color: $roxoNormal;
+                transform: translateY(-3px);
+            }
+
+            &[hidden] {
+                display: none;
+            }
+        }
+    }
+
+    #secaoEmpresas {
+        width: 100%;
+        padding: 65px 8%;
+        background-color: white;
+
+        .tituloEmpresas {
+            text-align: center;
+            margin-bottom: 40px;
+
+            h2 {
+                color: $roxoPoucoEscuro;
+                font-size: 25px;
+                font-weight: 800;
+                margin-bottom: 12px;
+            }
+
+            p {
+                color: $roxoPoucoEscuro;
+                font-size: 13px;
+            }
+        }
+
+        #carrosselEmpresas {
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+
+            button {
+                width: 38px;
+                height: 38px;
+                flex-shrink: 0;
+
+                background-color: $roxoPoucoEscuro;
+                color: white;
+                border-radius: 50%;
+
+                font-size: 20px;
+                cursor: pointer;
+
+                transition: .3s;
+
+                &:hover {
+                    background-color: $roxoNormal;
+                    transform: scale(1.1);
+                }
+
+                &[hidden] {
+                    display: none;
+                }
+            }
+
+            
+            #containerEmpresas.carrosselEmpresas {
+                display: flex;
+                gap: 24px;
+                overflow-x: auto;
+                overflow-y: hidden;
+                scroll-behavior: smooth;
+                scroll-snap-type: x mandatory;
+                padding: 20px 8px 30px;
+                scrollbar-width: none;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+
+                .cartao-empresa {
+                    flex: 0 0 calc(33.333% - 16px);
+                    min-width: 260px;
+
+                    scroll-snap-align: start;
+
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+
+                    background: #ffffff;
+
+                    border: 2px solid rgba(137, 82, 251, 0.12);
+                    border-radius: 22px;
+
+                    overflow: hidden;
+
+                    cursor: pointer;
+
+                    transition:
+                        transform 0.3s ease,
+                        box-shadow 0.3s ease,
+                        border-color 0.3s ease;
+
+                    box-shadow: 0 5px 18px rgba(58, 19, 103, 0.08);
+
+                    &:hover {
+                        transform: translateY(-6px);
+
+                        border-color: #8952FB;
+
+                        box-shadow: 0 12px 28px rgba(58, 19, 103, 0.15);
+                    }
+
+                    .logo-container {
+                        height: 190px;
+
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        padding: 30px;
+
+                        background: #ffffff;
+
+                        img {
+                            max-width: 100%;
+                            max-height: 130px;
+
+                            width: auto;
+                            height: auto;
+
+                            object-fit: contain;
+                        }
+                    }
+
+                    .infos {
+                        position: relative;
+
+                        padding: 22px;
+
+                        background: #f8f5ff;
+
+                        border-top: 3px solid #ffe800;
+
+                        h3 {
+                            color: #3a1367;
+
+                            font-size: 1.2rem;
+                            font-weight: 700;
+
+                            margin: 0 0 10px;
+                        }
+
+                        p {
+                            color: #6d5a85;
+
+                            font-size: 0.95rem;
+                            line-height: 1.5;
+
+                            margin: 0;
+                        }
+                    }
+                }
+            }
+
+            // Controles
+            .controlesEmpresas {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                gap: 24px;
+
+                margin: 10px auto 35px;
+
+                .botaoEmpresa {
+                    width: 46px;
+                    height: 46px;
+
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    border: none;
+                    border-radius: 50%;
+
+                    background: #8952FB;
+                    color: white;
+
+                    font-size: 1.15rem;
+
+                    cursor: pointer;
+
+                    box-shadow: 0 4px 12px rgba(58, 19, 103, 0.18);
+
+                    transition:
+                        background 0.25s ease,
+                        transform 0.25s ease,
+                        box-shadow 0.25s ease
+                    ;
+
+                    .anteriorEmpresa:disabled{
+                        opacity: 0.25 !important;
+                        background: #b9a5dc !important;
+                        color: #eeeeee !important;
+                        cursor: not-allowed !important;
+                        transform: none !important;
+                        box-shadow: none !important;
+                        filter: grayscale(1) !important;    
+                    }
+
+                    &:hover:not(:disabled) {
+                        background: #3a1367;
+
+                        transform: scale(1.08);
+                    }
+
+                    &:active:not(:disabled) {
+                        transform: scale(0.95);
+                    }
+
+                    &:disabled {
+                        opacity: 0.35;
+
+                        cursor: default;
+
+                        box-shadow: none;
+                    }
+                }
+
+                .indicadoresEmpresas {
+                    display: flex;
+                    align-items: center;
+
+                    gap: 9px;
+
+                    .indicadorEmpresa {
+                        width: 9px;
+                        height: 9px;
+
+                        border-radius: 50%;
+
+                        background: #d7c6f5;
+
+                        transition:
+                            width 0.3s ease,
+                            background 0.3s ease;
+
+                        &.ativo {
+                            width: 25px;
+
+                            border-radius: 10px;
+
+                            background: #8952FB;
+                        }
+                    }
+                }
+            }
+
+            // Tablets
+            @media (max-width: 900px) {
+
+                #containerEmpresas.carrosselEmpresas {
+
+                    .cartao-empresa {
+                        flex: 0 0 calc(50% - 12px);
+                    }
+                }
+            }
+
+            // Celulares
+            @media (max-width: 600px) {
+
+                #containerEmpresas.carrosselEmpresas {
+                    gap: 18px;
+
+                    padding: 15px 5px 25px;
+
+                    .cartao-empresa {
+                        flex: 0 0 85%;
+                        min-width: 0;
+
+                        border-radius: 18px;
+
+                        .logo-container {
+                            height: 160px;
+
+                            padding: 25px;
+
+                            img {
+                                max-height: 110px;
+                            }
+                        }
+
+                        .infos {
+                            padding: 18px;
+
+                            h3 {
+                                font-size: 1.1rem;
+                            }
+
+                            p {
+                                font-size: 0.9rem;
+                            }
+                        }
+                    }
+                }
+
+                .controlesEmpresas {
+                    gap: 18px;
+
+                    .botaoEmpresa {
+                        width: 42px;
+                        height: 42px;
+                    }
+                }
+            }
+
+        }
+    }
+}
 
 
-footer { 
+footer {
+    position: relative;
+    bottom: auto;
+    left: auto;
     background-color: $roxoEscuro;
     width: 100%;
     box-sizing: border-box;
@@ -507,6 +1135,8 @@ footer {
     }
 }
 
+// Responsividade do site
+
 @media (max-width:1000px) {
     header{
         display: flex;
@@ -516,6 +1146,178 @@ footer {
         #conteudoHeader{
             button{
                 margin: 0;
+            }
+        }
+    }
+}
+
+@media (max-width: 900px) {
+    
+    #secaoGaleria {
+        padding: 60px 5%;
+        
+        #galeriaImagens {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+
+    #secaoEdicoes {
+            min-height: 590px;
+            padding: 65px 3% 70px;
+
+            #carrosselEdicoes {
+                min-height: 370px;
+            }
+
+            #containerCarrossel {
+                height: 340px;
+            }
+
+            .cardEdicao {
+                width: 76%;
+                height: 310px;
+
+                .conteudoCardEdicao {
+                    padding: 28px;
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+
+                &.anterior {
+                    transform: translate(-78%, -50%) scale(.78);
+                }
+
+                &.proxima {
+                    transform: translate(-22%, -50%) scale(.78);
+                }
+            }
+
+            #edicaoAnterior {
+                left: 0;
+            }
+
+            #proximaEdicao {
+                right: 0;
+            }
+    }
+}
+
+@media (max-width: 600px) {
+
+    #secaoEdicoes {
+            min-height: 550px;
+            padding: 55px 15px 60px;
+
+            .tituloSecaoEdicoes {
+                p {
+                    font-size: 14px;
+                    padding: 0 10px;
+                }
+            }
+
+            #carrosselEdicoes {
+                min-height: 340px;
+                margin-top: 15px;
+            }
+
+            #containerCarrossel {
+                height: 300px;
+            }
+
+            .cardEdicao {
+                width: 86%;
+                height: 270px;
+                border-radius: 18px;
+
+                .conteudoCardEdicao {
+                    padding: 22px;
+
+                    .numeroEdicao {
+                        font-size: 13px;
+                    }
+
+                    h3 {
+                        font-size: 38px;
+                    }
+
+                    p {
+                        font-size: 12px;
+                        line-height: 1.5;
+                    }
+
+                    .indicadorEdicao {
+                        right: 18px;
+                        bottom: 15px;
+                        font-size: 12px;
+                    }
+                }
+
+                &.anterior {
+                    transform: translate(-72%, -50%) scale(.72);
+                }
+
+                &.proxima {
+                    transform: translate(-28%, -50%) scale(.72);
+                }
+            }
+
+            #edicaoAnterior,
+            #proximaEdicao {
+                width: 38px;
+                height: 38px;
+                font-size: 21px;
+            }
+
+            #edicaoAnterior {
+                left: 0;
+            }
+
+            #proximaEdicao {
+                right: 0;
+            }
+    }
+
+    #secaoGaleria {
+        padding: 50px 18px;
+
+        .tituloGaleria h2 {
+            font-size: 21px;
+        }
+
+        #categoriasGaleria {
+            gap: 8px;
+
+            .categoria {
+                padding: 9px 13px;
+                font-size: 10px;
+            }
+        }
+
+        #galeriaImagens {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+    }
+
+    #secaoEmpresas {
+        padding: 50px 15px;
+
+        .tituloEmpresas h2 {
+            font-size: 20px;
+        }
+
+        #carrosselEmpresas {
+            gap: 8px;
+
+            #containerEmpresas {
+                gap: 15px;
+
+                .cardEmpresa {
+                    flex-basis: 95px;
+                    height: 65px;
+                }
             }
         }
     }
