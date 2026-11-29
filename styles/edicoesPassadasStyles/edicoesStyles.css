@@ -142,8 +142,8 @@ header #hamburguerMenu .hamburger {
   top: 0;
   right: 0;
   z-index: 1;
-  width: 40px;
-  height: 40px;
+  width: 70px;
+  height: 50px;
   padding: 0.5em 1em;
   border-radius: 0 0.12em 0.12em 0;
   cursor: pointer;
@@ -431,9 +431,10 @@ header #hamburguerMenu .menu > div > div button:hover {
 }
 #paginaEdicoes #secaoEdicoes #edicaoAnterior,
 #paginaEdicoes #secaoEdicoes #proximaEdicao {
-  position: absolute;
+  position: relative;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 1;
   width: 52px;
   height: 52px;
   border: none;
@@ -524,7 +525,7 @@ header #hamburguerMenu .menu > div > div button:hover {
 }
 #paginaEdicoes #secaoGaleria #galeriaImagens .cardImagemGaleria {
   width: 100%;
-  aspect-ratio: 4/3;
+  aspect-ratio: 16/9;
   overflow: hidden;
   border-radius: 12px;
   background-color: #fdef92;
@@ -535,6 +536,7 @@ header #hamburguerMenu .menu > div > div button:hover {
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  display: block;
   transition: transform 0.4s ease;
 }
 #paginaEdicoes #secaoGaleria #galeriaImagens .cardImagemGaleria img:hover {
@@ -891,6 +893,7 @@ footer .rodape .container2 label {
 
 @media (max-width: 1000px) {
   header {
+    z-index: 3;
     display: flex;
     justify-content: baseline;
     padding: 0px 20px 0px 5rem;
