@@ -6,7 +6,7 @@
       "titulo": "SeTEC XVI",
       "descricao": "Uma edição inesquecível!",
       "capa": {
-        "url": "./assets/imagens/capa_XVI.jpg",
+        "url": "./assets/imagens/capa_XVI.JPG",
         "alt": "Fotografia de destaque da SeTEC XVI"
       },
       "imagens": [
@@ -68,7 +68,7 @@
       "titulo": "SeTEC XIV",
       "descricao": "Uma edição inesquecível!",
       "capa": {
-        "url": "./assets/imagens/capa_XIV.jpg",
+        "url": "./assets/imagens/capa_XIV.JPG",
         "alt": "Fotografia de destaque da SeTEC XIV"
       },
       "imagens": [
