@@ -1137,157 +1137,76 @@ footer {
 
 // Responsividade do site
 
-@media (max-width:1000px) {
-    header{
+$breakpoint-tablet: 1000px;
+$breakpoint-mobile: 425px;
+
+// Evita repetir a matemática de posicionamento dos cards laterais
+@mixin posicao-cards-edicao($offset-anterior, $offset-proxima, $escala) {
+    &.anterior { transform: translate($offset-anterior, -50%) scale($escala); }
+    &.proxima  { transform: translate($offset-proxima, -50%) scale($escala); }
+}
+
+// tablet 1000px
+@media (max-width: $breakpoint-tablet) {
+    header {
         z-index: 3;
         display: flex;
         justify-content: baseline;
-        padding: 0px 20px 0px $espacamentoPadraoEsquerdaTablet;
+        padding: 0 20px 0 $espacamentoPadraoEsquerdaTablet;
 
-        #conteudoHeader{
-            button{
-                margin: 0;
-            }
+        #conteudoHeader button {
+            margin: 0;
         }
     }
 
-
-}
-
-@media (max-width: 900px) {
-    
     #secaoGaleria {
         padding: 60px 5%;
-        
+
         #galeriaImagens {
             grid-template-columns: repeat(3, minmax(0, 1fr));
         }
     }
 
     #secaoEdicoes {
-            min-height: 590px;
-            padding: 65px 3% 70px;
+        min-height: 590px;
+        padding: 65px 3% 70px;
 
-            #carrosselEdicoes {
-                min-height: 370px;
+        #carrosselEdicoes { min-height: 370px; }
+        #containerCarrossel { height: 340px; }
+
+        .cardEdicao {
+            width: 76%;
+            height: 310px;
+            @include posicao-cards-edicao(-78%, -22%, 0.78);
+
+            .conteudoCardEdicao {
+                padding: 28px;
+                p { font-size: 14px; }
             }
+        }
 
-            #containerCarrossel {
-                height: 340px;
-            }
-
-            .cardEdicao {
-                width: 76%;
-                height: 310px;
-
-                .conteudoCardEdicao {
-                    padding: 28px;
-
-                    p {
-                        font-size: 14px;
-                    }
-                }
-
-                &.anterior {
-                    transform: translate(-78%, -50%) scale(.78);
-                }
-
-                &.proxima {
-                    transform: translate(-22%, -50%) scale(.78);
-                }
-            }
-
-            #edicaoAnterior {
-                left: 0;
-            }
-
-            #proximaEdicao {
-                right: 0;
-            }
+        // Definido apenas aqui; o mobile herda automaticamente
+        #edicaoAnterior { left: 0; }
+        #proximaEdicao  { right: 0; }
     }
 }
 
-@media (max-width: 600px) {
+// celular 425px
+@media (max-width: $breakpoint-mobile) {
+    header #logoHeader {
+        margin: 0 auto;
+    }
 
-    #secaoEdicoes {
-            min-height: 550px;
-            padding: 55px 15px 60px;
-
-            .tituloSecaoEdicoes {
-                p {
-                    font-size: 14px;
-                    padding: 0 10px;
-                }
-            }
-
-            #carrosselEdicoes {
-                min-height: 340px;
-                margin-top: 15px;
-            }
-
-            #containerCarrossel {
-                height: 300px;
-            }
-
-            .cardEdicao {
-                width: 86%;
-                height: 270px;
-                border-radius: 18px;
-
-                .conteudoCardEdicao {
-                    padding: 22px;
-
-                    .numeroEdicao {
-                        font-size: 13px;
-                    }
-
-                    h3 {
-                        font-size: 38px;
-                    }
-
-                    p {
-                        font-size: 12px;
-                        line-height: 1.5;
-                    }
-
-                    .indicadorEdicao {
-                        right: 18px;
-                        bottom: 15px;
-                        font-size: 12px;
-                    }
-                }
-
-                &.anterior {
-                    transform: translate(-72%, -50%) scale(.72);
-                }
-
-                &.proxima {
-                    transform: translate(-28%, -50%) scale(.72);
-                }
-            }
-
-            #edicaoAnterior,
-            #proximaEdicao {
-                width: 38px;
-                height: 38px;
-                font-size: 21px;
-            }
-
-            #edicaoAnterior {
-                left: 0;
-            }
-
-            #proximaEdicao {
-                right: 0;
-            }
+    // Espaçamento unificado para seções semelhantes
+    #secaoGaleria,
+    #secaoEmpresas {
+        padding: 50px 15px;
     }
 
     #secaoGaleria {
-        padding: 50px 18px;
+        padding-inline: 18px; // Mantém os 18px laterais originais
 
-        .tituloGaleria h2 {
-            font-size: 21px;
-        }
+        .tituloGaleria h2 { font-size: 21px; }
 
         #categoriasGaleria {
             gap: 8px;
@@ -1305,11 +1224,7 @@ footer {
     }
 
     #secaoEmpresas {
-        padding: 50px 15px;
-
-        .tituloEmpresas h2 {
-            font-size: 20px;
-        }
+        .tituloEmpresas h2 { font-size: 20px; }
 
         #carrosselEmpresas {
             gap: 8px;
@@ -1324,12 +1239,53 @@ footer {
             }
         }
     }
-}
 
-@media (max-width:425px) {
-    header{
-        #logoHeader{
-            margin: 0px auto;
+    #secaoEdicoes {
+        min-height: 550px;
+        padding: 55px 15px 60px;
+
+        .tituloSecaoEdicoes p {
+            font-size: 14px;
+            padding: 0 10px;
+        }
+
+        #carrosselEdicoes {
+            min-height: 340px;
+            margin-top: 15px;
+        }
+
+        #containerCarrossel { 
+            height: 300px; 
+        }
+
+        .cardEdicao {
+            width: 100%;
+            height: 270px;
+            border-radius: 18px;
+            @include posicao-cards-edicao(-72%, -28%, 0.72);
+
+            .conteudoCardEdicao {
+                .numeroEdicao { font-size: 13px; }
+                h3            { font-size: 38px; }
+
+                p {
+                    font-size: 12px;
+                    line-height: 1.5;
+                }
+
+                .indicadorEdicao {
+                    right: 18px;
+                    bottom: 15px;
+                    font-size: 12px;
+                }
+            }
+        }
+
+        #edicaoAnterior,
+        #proximaEdicao {
+            width: 38px;
+            height: 38px;
+            font-size: 21px;
         }
     }
 }

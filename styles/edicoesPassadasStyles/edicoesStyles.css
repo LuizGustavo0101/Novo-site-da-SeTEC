@@ -896,13 +896,11 @@ footer .rodape .container2 label {
     z-index: 3;
     display: flex;
     justify-content: baseline;
-    padding: 0px 20px 0px 5rem;
+    padding: 0 20px 0 5rem;
   }
   header #conteudoHeader button {
     margin: 0;
   }
-}
-@media (max-width: 900px) {
   #secaoGaleria {
     padding: 60px 5%;
   }
@@ -923,17 +921,17 @@ footer .rodape .container2 label {
     width: 76%;
     height: 310px;
   }
-  #secaoEdicoes .cardEdicao .conteudoCardEdicao {
-    padding: 28px;
-  }
-  #secaoEdicoes .cardEdicao .conteudoCardEdicao p {
-    font-size: 14px;
-  }
   #secaoEdicoes .cardEdicao.anterior {
     transform: translate(-78%, -50%) scale(0.78);
   }
   #secaoEdicoes .cardEdicao.proxima {
     transform: translate(-22%, -50%) scale(0.78);
+  }
+  #secaoEdicoes .cardEdicao .conteudoCardEdicao {
+    padding: 28px;
+  }
+  #secaoEdicoes .cardEdicao .conteudoCardEdicao p {
+    font-size: 14px;
   }
   #secaoEdicoes #edicaoAnterior {
     left: 0;
@@ -942,7 +940,44 @@ footer .rodape .container2 label {
     right: 0;
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 425px) {
+  header #logoHeader {
+    margin: 0 auto;
+  }
+  #secaoGaleria,
+  #secaoEmpresas {
+    padding: 50px 15px;
+  }
+  #secaoGaleria {
+    padding-inline: 18px;
+  }
+  #secaoGaleria .tituloGaleria h2 {
+    font-size: 21px;
+  }
+  #secaoGaleria #categoriasGaleria {
+    gap: 8px;
+  }
+  #secaoGaleria #categoriasGaleria .categoria {
+    padding: 9px 13px;
+    font-size: 10px;
+  }
+  #secaoGaleria #galeriaImagens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  #secaoEmpresas .tituloEmpresas h2 {
+    font-size: 20px;
+  }
+  #secaoEmpresas #carrosselEmpresas {
+    gap: 8px;
+  }
+  #secaoEmpresas #carrosselEmpresas #containerEmpresas {
+    gap: 15px;
+  }
+  #secaoEmpresas #carrosselEmpresas #containerEmpresas .cardEmpresa {
+    flex-basis: 95px;
+    height: 65px;
+  }
   #secaoEdicoes {
     min-height: 550px;
     padding: 55px 15px 60px;
@@ -959,12 +994,15 @@ footer .rodape .container2 label {
     height: 300px;
   }
   #secaoEdicoes .cardEdicao {
-    width: 86%;
+    width: 100%;
     height: 270px;
     border-radius: 18px;
   }
-  #secaoEdicoes .cardEdicao .conteudoCardEdicao {
-    padding: 22px;
+  #secaoEdicoes .cardEdicao.anterior {
+    transform: translate(-72%, -50%) scale(0.72);
+  }
+  #secaoEdicoes .cardEdicao.proxima {
+    transform: translate(-28%, -50%) scale(0.72);
   }
   #secaoEdicoes .cardEdicao .conteudoCardEdicao .numeroEdicao {
     font-size: 13px;
@@ -981,60 +1019,10 @@ footer .rodape .container2 label {
     bottom: 15px;
     font-size: 12px;
   }
-  #secaoEdicoes .cardEdicao.anterior {
-    transform: translate(-72%, -50%) scale(0.72);
-  }
-  #secaoEdicoes .cardEdicao.proxima {
-    transform: translate(-28%, -50%) scale(0.72);
-  }
   #secaoEdicoes #edicaoAnterior,
   #secaoEdicoes #proximaEdicao {
     width: 38px;
     height: 38px;
     font-size: 21px;
-  }
-  #secaoEdicoes #edicaoAnterior {
-    left: 0;
-  }
-  #secaoEdicoes #proximaEdicao {
-    right: 0;
-  }
-  #secaoGaleria {
-    padding: 50px 18px;
-  }
-  #secaoGaleria .tituloGaleria h2 {
-    font-size: 21px;
-  }
-  #secaoGaleria #categoriasGaleria {
-    gap: 8px;
-  }
-  #secaoGaleria #categoriasGaleria .categoria {
-    padding: 9px 13px;
-    font-size: 10px;
-  }
-  #secaoGaleria #galeriaImagens {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-  #secaoEmpresas {
-    padding: 50px 15px;
-  }
-  #secaoEmpresas .tituloEmpresas h2 {
-    font-size: 20px;
-  }
-  #secaoEmpresas #carrosselEmpresas {
-    gap: 8px;
-  }
-  #secaoEmpresas #carrosselEmpresas #containerEmpresas {
-    gap: 15px;
-  }
-  #secaoEmpresas #carrosselEmpresas #containerEmpresas .cardEmpresa {
-    flex-basis: 95px;
-    height: 65px;
-  }
-}
-@media (max-width: 425px) {
-  header #logoHeader {
-    margin: 0px auto;
   }
 }/*# sourceMappingURL=edicoesStyles.css.map */
