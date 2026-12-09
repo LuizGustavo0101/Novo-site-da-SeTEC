@@ -407,7 +407,7 @@ header #hamburguerMenu .menu > div > div button:hover {
 #sec1 {
   margin-top: 70px;
   height: 25rem;
-  background-image: linear-gradient(to right, #3a1367 5%, rgba(123, 44, 191, 0)), url("../../assets/imagens/imagem_ilustrativa_setec.png");
+  background-image: linear-gradient(to right, #3a1367 5%, rgba(123, 44, 191, 0)), url("../../assets/imagens/capa_XVI.JPG");
   background-size: cover;
   background-position: center;
   position: relative;
@@ -854,39 +854,202 @@ header #hamburguerMenu .menu > div > div button:hover {
   line-height: 22px;
   margin-top: 20px;
 }
-#sec6 .empresas .grid-empresas {
-  flex: 2;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+#sec6 .empresas #carrosselEmpresas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
   gap: 20px;
 }
-#sec6 .empresas .grid-empresas .cartao-empresa {
-  background-color: #F4ECFA;
-  border-radius: 16px;
+#sec6 .empresas #carrosselEmpresas button {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  background-color: #3a1367;
+  color: white;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#sec6 .empresas #carrosselEmpresas button:hover {
+  background-color: #6d33a2;
+  transform: scale(1.1);
+}
+#sec6 .empresas #carrosselEmpresas button[hidden] {
+  display: none;
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas {
+  display: flex;
+  width: 100%;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding: 20px 8px 30px;
+  scrollbar-width: none;
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas::-webkit-scrollbar {
+  display: none;
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa {
+  flex: 0 0 calc(33.3333% - 16px);
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  align-items: center;
-  padding: 20px 20px;
-}
-#sec6 .empresas .grid-empresas .cartao-empresa:hover {
-  transform: scale(1.1);
-  transition: 0.3s;
-  box-shadow: 0px 0px 40px 4px rgba(0, 0, 0, 0.61);
+  background: #ffffff;
+  border: 2px solid rgba(137, 82, 251, 0.12);
+  border-radius: 22px;
+  overflow: hidden;
   cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 5px 18px rgba(58, 19, 103, 0.08);
 }
-#sec6 .empresas .grid-empresas .cartao-empresa .logo-container img {
-  border-radius: 10px;
-  width: 120px;
-  height: 80px;
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa:hover {
+  transform: translateY(-6px);
+  border-color: #8952FB;
+  box-shadow: 0 12px 28px rgba(58, 19, 103, 0.15);
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .logo-container {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: #ffffff;
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .logo-container img {
+  max-width: 100%;
+  max-height: 120px;
+  width: auto;
+  height: auto;
   -o-object-fit: contain;
      object-fit: contain;
 }
-#sec6 .empresas .grid-empresas .cartao-empresa .infos {
-  text-align: center;
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos {
+  position: relative;
+  padding: 22px;
+  background: #f8f5ff;
+  border-top: 3px solid #ffe800;
 }
-#sec6 .empresas .grid-empresas .cartao-empresa .infos h3 {
-  font-size: 20px;
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos h3 {
+  color: #3a1367;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+#sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos p {
+  color: #6d5a85;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 10px auto 35px;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #F4ECFA;
+  color: #7a3fb0;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(58, 19, 103, 0.18);
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa .anteriorEmpresa:disabled {
+  opacity: 0.25 !important;
+  background: #F4ECFA !important;
+  color: #eeeeee !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  box-shadow: none !important;
+  filter: grayscale(1) !important;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa:hover:not(:disabled) {
+  transform: scale(1.08);
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa:active:not(:disabled) {
+  transform: scale(0.95);
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa:disabled {
+  opacity: 0.35;
+  cursor: default;
+  box-shadow: none;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .indicadoresEmpresas {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .indicadoresEmpresas .indicadorEmpresa {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d7c6f5;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+#sec6 .empresas #carrosselEmpresas .controlesEmpresas .indicadoresEmpresas .indicadorEmpresa.ativo {
+  width: 25px;
+  border-radius: 10px;
+  background: #8952FB;
+}
+@media (max-width: 768px) {
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa {
+    flex: 0 0 calc(50% - 12px);
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .logo-container {
+    height: 80px;
+    padding-top: 50px;
+  }
+}
+@media (max-width: 425px) {
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas {
+    gap: 18px;
+    padding: 15px 5px 25px;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa {
+    flex: 0 0 85%;
+    min-width: 0;
+    border-radius: 18px;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .logo-container {
+    height: 50px;
+    padding: 25px;
+    padding-top: 50px;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .logo-container img {
+    max-height: 80px;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos {
+    padding: 18px;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos h3 {
+    font-size: 1.1rem;
+  }
+  #sec6 .empresas #carrosselEmpresas #containerEmpresas.carrosselEmpresas .cartao-empresa .infos p {
+    font-size: 0.9rem;
+  }
+  #sec6 .empresas #carrosselEmpresas .controlesEmpresas {
+    gap: 18px;
+  }
+  #sec6 .empresas #carrosselEmpresas .controlesEmpresas .botaoEmpresa {
+    width: 42px;
+    height: 42px;
+  }
 }
 #sec6 .curva6 {
   position: absolute;
@@ -992,7 +1155,7 @@ header #hamburguerMenu .menu > div > div button:hover {
   background-image: linear-gradient(to top, rgba(58, 19, 103, 0.6) 100%), url("../../assets/imagens/setec14_2.jpg");
 }
 #sec7 .ultimaEdicao .imagensEdicoes .card3 {
-  background-image: linear-gradient(to top, rgba(58, 19, 103, 0.6) 100%), url("../../assets/imagens/setec14_2.jpg");
+  background-image: linear-gradient(to top, rgba(58, 19, 103, 0.6) 100%), url("../../assets/imagens/capa_XIV.JPG");
 }
 #sec7 .curva7 {
   position: absolute;
