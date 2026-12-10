@@ -557,7 +557,6 @@ function atualizarCarrossel() {
         estado.indiceEdicao === edicoes.length - 1;
 }
 
-
 function selecionarEdicao(indice) {
     if (indice < 0 || indice >= edicoes.length) return;
 
@@ -574,14 +573,29 @@ function selecionarEdicao(indice) {
 
 function atualizarGaleria() {
     const edicaoAtual = edicoes[estado.indiceEdicao];
-
     elementos.galeria.innerHTML = "";
-
     const imagens = Array.isArray(edicaoAtual.imagens)
         ? edicaoAtual.imagens
-        : []
-    ;
+        : [];
 
+    // Verifica se a categoria selecionada existe na edição atual
+    if (estado.categoria !== "todas") {
+
+        const categoriaExiste = imagens.some(imagem => {
+            const categorias = Array.isArray(imagem.categoria)
+                ? imagem.categoria
+                : [imagem.categoria];
+
+            return categorias.includes(estado.categoria);
+        });
+
+        // Se não existir, seleciona "todas"
+        if (!categoriaExiste) {
+            estado.categoria = "todas";
+        }
+    }
+
+    // Filtra as imagens
     estado.imagensFiltradas = estado.categoria === "todas"
         ? imagens
         : imagens.filter(imagem => {
@@ -590,8 +604,7 @@ function atualizarGaleria() {
                 : [imagem.categoria];
 
             return categorias.includes(estado.categoria);
-        })
-    ;
+        });
 
     estado.imagensCarregadas = Math.min(
         Math.max(estado.imagensCarregadas, CONFIG.imagensPorCarregamento),
@@ -603,7 +616,6 @@ function atualizarGaleria() {
     atualizarBotoesCategoria();
     salvarEstado();
 }
-
 
 function carregarLoteImagens() {
     const inicio = 0;
@@ -702,14 +714,36 @@ function atualizarBotaoVerMais() {
 // 9. CATEGORIAS
 
 function atualizarBotoesCategoria() {
-    const botoes = elementos.categorias.querySelectorAll(
-        ".categoria"
-    );
+    const botoes = elementos.categorias.querySelectorAll(".categoria");
+    const edicaoAtual = edicoes[estado.indiceEdicao];
+    const imagens = Array.isArray(edicaoAtual.imagens)
+        ? edicaoAtual.imagens
+        : [];
 
     botoes.forEach(botao => {
+        const categoria = botao.dataset.categoria;
+
+        // O botão "todas" sempre permanece visível
+        if (categoria === "todas") {
+            botao.hidden = false;
+        } else {
+            // Verifica se existe alguma imagem dessa categoria
+            const temImagens = imagens.some(imagem => {
+                const categorias = Array.isArray(imagem.categoria)
+                    ? imagem.categoria
+                    : [imagem.categoria];
+
+                return categorias.includes(categoria);
+            });
+
+            // Esconde o botão caso não existam imagens
+            botao.hidden = !temImagens;
+        }
+
+        // Mantém a categoria selecionada visualmente
         botao.classList.toggle(
             "ativa",
-            botao.dataset.categoria === estado.categoria
+            categoria === estado.categoria
         );
     });
 }
@@ -767,5 +801,3 @@ window.addEventListener("load", () => {
         }, 300);
     }
 });
-
-
