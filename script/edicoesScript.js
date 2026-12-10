@@ -1,5 +1,34 @@
 "use strict";
 
+function AbrirPopup(){    
+    const checkbox = hamburguerMenu.querySelector('.checkbox-toggle');
+    checkbox.checked = false;
+
+    const telaPreta = document.querySelector("#fundoPopup")
+    const containerPopup = document.querySelector(".popupInscricao")
+    const dataInicial = new Date("2026/08/24 00:00:00");
+    const dataFinal   = new Date("2026/08/28 23:59:59");
+    const agora = new Date;
+
+    const estaNoIntervalo = agora >= dataInicial && agora <= dataFinal;
+    if (estaNoIntervalo) {
+        document.querySelector("#fundoPopup1").style.display = "flex";
+    } else {
+        document.querySelector("#fundoPopup2").style.display = "flex";
+    }
+}
+
+function fecharPopup(){
+    document.querySelector("#fundoPopup1").style.display = "none";
+    document.querySelector("#fundoPopup2").style.display = "none";
+}
+
+function abrirInta(){
+    fecharPopup();
+    window.location.href = 'https://www.instagram.com/setecpoli/';
+}
+
+
 // 1. CONFIGURAÇÕES
 
 const CONFIG = {

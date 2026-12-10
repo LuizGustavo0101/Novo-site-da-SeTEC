@@ -370,6 +370,8 @@ header {
     right: 0;
     z-index: 4;
 
+    
+
     .popupInscricao{
         background-color: white;
         width: 200px;
@@ -481,15 +483,30 @@ header {
 }
 
 #section1{
-    background-color: white;
     display: flex;
     flex-direction: column;
     margin-top: $tamanhoHeader;
     position: relative;
     overflow: hidden;
-
+    
     #titulo{
         margin-top: -1px;
+
+        .voltar{
+            background-color: $roxoPoucoEscuro;
+            padding: 2rem 0rem 0px 11rem;
+
+            a{
+                color: #F4ECFA;
+                font-weight: bold;
+                text-decoration: none;
+
+                &:hover{
+                    cursor: pointer;
+                    text-decoration: underline;
+                }
+            }
+        }
 
         .containerTitulo{
             padding: 1rem $espacamentoPadraoDireita 20px $espacamentoPadraoEsquerda;

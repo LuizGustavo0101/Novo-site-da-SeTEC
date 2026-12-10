@@ -295,8 +295,143 @@ header #hamburguerMenu .menu > div > div button:hover {
   }
 }
 
+#fundoPopup1 {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.3);
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+}
+#fundoPopup1 .popupInscricao {
+  background-color: white;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 30px;
+  border-radius: 20px;
+}
+#fundoPopup1 .popupInscricao .fecharPopupInscricao {
+  position: absolute;
+  margin: -8.5rem 0px 0px 13rem;
+  justify-content: end;
+  color: black;
+  width: 20px;
+  height: 20px;
+  border-radius: 100px;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+#fundoPopup1 .popupInscricao .fecharPopupInscricao:hover {
+  color: red;
+}
+#fundoPopup1 .popupInscricao p {
+  text-align: center;
+}
+#fundoPopup1 .popupInscricao .abrirInsta {
+  background-color: #ffe800;
+  padding: 10px 20px;
+  border-radius: 100px;
+  color: #351a4a;
+  font-weight: bold;
+  cursor: pointer;
+}
+#fundoPopup1 .popupInscricao .abrirInsta:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+#fundoPopup2 {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.3);
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+}
+#fundoPopup2 .popupInscricao {
+  background-color: white;
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 30px;
+  border-radius: 20px;
+}
+#fundoPopup2 .popupInscricao .fecharPopupInscricao {
+  position: absolute;
+  margin: -15rem 0px 0px 12rem;
+  justify-content: end;
+  color: black;
+  width: 20px;
+  height: 20px;
+  border-radius: 100px;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+#fundoPopup2 .popupInscricao .fecharPopupInscricao:hover {
+  color: red;
+}
+#fundoPopup2 .popupInscricao p {
+  text-align: center;
+}
+#fundoPopup2 .popupInscricao .abrirInsta {
+  background-color: #ffe800;
+  padding: 10px 20px;
+  border-radius: 100px;
+  color: #351a4a;
+  font-weight: bold;
+  cursor: pointer;
+}
+#fundoPopup2 .popupInscricao .abrirInsta:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
 #paginaEdicoes {
   margin-top: 70px;
+  background: #f4ecfa;
+}
+#paginaEdicoes .voltar {
+  padding: 3rem 0rem 0px 11rem;
+}
+@media (max-width: 768px) {
+  #paginaEdicoes .voltar {
+    padding: 4rem 0px 0px 5rem;
+  }
+}
+@media (max-width: 425px) {
+  #paginaEdicoes .voltar {
+    padding: 2rem 0px 0rem 0px;
+    display: flex;
+    justify-content: center;
+  }
+}
+#paginaEdicoes .voltar a {
+  color: #351a4a;
+  font-weight: bold;
+  text-decoration: none;
+}
+#paginaEdicoes .voltar a:hover {
+  cursor: pointer;
+  text-decoration: underline;
 }
 #paginaEdicoes #secaoEdicoes {
   position: relative;
@@ -1009,6 +1144,7 @@ footer .rodape .container2 label {
     height: 65px;
   }
   #secaoEdicoes {
+    margin-top: 0rem;
     min-height: 550px;
     padding: 55px 15px 60px;
   }

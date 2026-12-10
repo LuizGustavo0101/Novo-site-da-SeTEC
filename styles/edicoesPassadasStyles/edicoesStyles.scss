@@ -359,8 +359,156 @@ header {
     }
 }
 
+#fundoPopup1{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.3);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+
+    .popupInscricao{
+        background-color: white;
+        width: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 30px 30px;
+        border-radius: 20px;
+
+        .fecharPopupInscricao{
+            position: absolute;
+            margin: -8.5rem 0px 0px 13rem;
+            justify-content: end;
+            color: black;
+            width: 20px;
+            height: 20px;
+            border-radius: 100px;
+            background-color: transparent;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+
+            &:hover{
+                color: red;
+            }
+        }
+
+        p{
+            text-align: center;
+        }
+
+        .abrirInsta{
+            background-color: $amarelo;
+            padding: 10px 20px;
+            border-radius: 100px;
+            color: $roxoEscuro;
+            font-weight: bold;
+            cursor: pointer;
+
+            &:hover{
+                transform: scale(1.1);
+                transition: .5s;
+            }
+        }
+    }
+}
+
+#fundoPopup2{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.3);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+
+    .popupInscricao{
+        background-color: white;
+        width: 240px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 40px 30px;
+        border-radius: 20px;
+
+        .fecharPopupInscricao{
+            position: absolute;
+            margin: -15rem 0px 0px 12rem;
+            justify-content: end;
+            color: black;
+            width: 20px;
+            height: 20px;
+            border-radius: 100px;
+            background-color: transparent;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+
+            &:hover{
+                color: red;
+            }
+        }
+
+        p{
+            text-align: center;
+        }
+
+        .abrirInsta{
+            background-color: $amarelo;
+            padding: 10px 20px;
+            border-radius: 100px;
+            color: $roxoEscuro;
+            font-weight: bold;
+            cursor: pointer;
+
+            &:hover{
+                transform: scale(1.1);
+                transition: .5s;
+            }
+        }
+    }
+}
+
 #paginaEdicoes{
     margin-top: 70px;
+    background: #f4ecfa;
+
+    .voltar{
+        padding: 3rem 0rem 0px 11rem;
+
+        @media (max-width: 768px) {
+            padding: 4rem 0px 0px 5rem;
+        }
+
+        @media (max-width: 425px) {
+            padding: 2rem 0px 0rem 0px;
+            display: flex;
+            justify-content: center;
+        }
+
+        a{
+            color: #351a4a;
+            font-weight: bold;
+            text-decoration: none;
+
+            &:hover{
+                cursor: pointer;
+                text-decoration: underline;
+            }
+        }
+    }
 
     #secaoEdicoes {
         position: relative;
@@ -1270,6 +1418,7 @@ $breakpoint-mobile: 425px;
     }
 
     #secaoEdicoes {
+        margin-top: 0rem;
         min-height: 550px;
         padding: 55px 15px 60px;
 
