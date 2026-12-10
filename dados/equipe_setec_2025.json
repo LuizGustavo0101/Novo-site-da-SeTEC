@@ -1,180 +1,18 @@
 {
-    "gestao2026":{
-        "ano": 2025,
-        "equipe": [{
-            "geral": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Sara Gomes",
-                        "img": "./assets/imagens/Carometro/geral/imgSaraBarbosa.jpg"
-                    },
-                    "2": {
-                        "Nome": "Tiago Barbosa",
-                        "img": "./assets/imagens/Carometro/geral/imgTiago.jpg"
-                    }
-                },
-                "analistas": {}
-            },
-            "comercial": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Clarisse",
-                        "img": "./assets/imagens/Carometro/comercial/imgClarisse.jpg"
-                    },
-                    "2": {
-                        "Nome": "Lucas",
-                        "img": "./assets/imagens/Carometro/comercial/imgLucas.jpg"
-                    }
-                },
-                "analistas": {
-                    "1": {
-                        "Nome": "Luis Otávio",
-                        "img": "./assets/imagens/Carometro/comercial/imgLuisOtavio.jpg"
-                    },
-                    "2": {
-                        "Nome": "Pedro Dias",
-                        "img": "./assets/imagens/Carometro/comercial/imgPedroDias.jpg"
-                    },
-                    "3": {
-                        "Nome": "Pedro Müller",
-                        "img": "./assets/imagens/Carometro/comercial/imgPedroMuller.jpg"
-                    }
-                }
-            },
-            "marketing": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "João Pedro",
-                        "img": "./assets/imagens/Carometro/marketing/imgJoao.jpg"
-                    },
-                    "2": {
-                        "Nome": "Luiz",
-                        "img": "./assets/imagens/Carometro/marketing/imgLuiz.jpg"
-                    },
-                    "3": {
-                        "Nome": "Murilo",
-                        "img": "./assets/imagens/Carometro/marketing/imgMurilo.jpg"
-                    }
-                },
-                "analistas": {
-                    "1": {
-                        "Nome": "Agatha",
-                        "img": "./assets/imagens/Carometro/marketing/imgAgatha.jpg"
-                    },
-                    "2": {
-                        "Nome": "Hugo",
-                        "img": "./assets/imagens/Carometro/marketing/imgHugo.jpg"
-                    },
-                    "3": {
-                        "Nome": "Isabela",
-                        "img": "./assets/imagens/Carometro/marketing/imgIsabela.jpg"
-                    },
-                    "4": {
-                        "Nome": "Leonardo",
-                        "img": "./assets/imagens/Carometro/marketing/imgLeonardo.jpg"
-                    },
-                    "5": {
-                        "Nome": "Victor",
-                        "img": "./assets/imagens/Carometro/marketing/imgVictor.jpg"
-                    }
-                }
-            },
-            "redesECultura": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Laura",
-                        "img": "./assets/imagens/Carometro/redes/imgLaura.jpg"
-                    }
-                },
-                "analistas": {
-                    "1": {
-                        "Nome": "Bruno",
-                        "img": "./assets/imagens/Carometro/redes/imgBruno.jpg"
-                    },
-                    "2": {
-                        "Nome": "Ezequiel",
-                        "img": "./assets/imagens/Carometro/redes/imgEzequiel.jpg"
-                    },
-                    "3": {
-                        "Nome": "Isabella Carvalho",
-                        "img": "./assets/imagens/Carometro/redes/imgIsabelaCarvalho.jpg"
-                    },
-                    "4": {
-                        "Nome": "João Pedro",
-                        "img": "./assets/imagens/Carometro/redes/imgPerfeitinha.jpg"
-                    },
-                    "5": {
-                        "Nome": "Maria Luiza",
-                        "img": "./assets/imagens/Carometro/redes/imgMaria.jpg"
-                    },
-                    "6": {
-                        "Nome": "Pedro Mendes",
-                        "img": "./assets/imagens/Carometro/redes/imgPedroMendes.jpg"
-                    }
-                }
-            },
-            "infraestrutura": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "João Paulo",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgJota.jpg"
-                    }
-                },
-                "analistas": {
-                    "1": {
-                        "Nome": "João Marcos",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgJoaoMarcos.jpg"
-                    },
-                    "2": {
-                        "Nome": "Kauan",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgKauan.jpg"
-                    },
-                    "3": {
-                        "Nome": "Nicolas",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgNicolas.jpg"
-                    },
-                    "4": {
-                        "Nome": "Rian",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgRian.jpg"
-                    },
-                    "5": {
-                        "Nome": "Sara Magrini",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgSara.jpg"
-                    },
-                    "6": {
-                        "Nome": "Sarah de Almeida",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgSarah.jpg"
-                    }
-                }
-            },
-            "financeiro": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Gustavo",
-                        "img": "./assets/imagens/Carometro/financeiro/imgGustavo.png"
-                    },
-                    "2": {
-                        "Nome": "João Paulo",
-                        "img": "./assets/imagens/Carometro/financeiro/imgJota.jpg"
-                    }
-                },
-                "analistas": {}
-            }
-        }]
-    },
-
     "gestao2025":{
         "ano": 2025,
         "equipe": [{
             "geral": {
                 "coordenacao": {
                     "1": {
-                        "Nome": "Sara Gomes",
-                        "img": "./assets/imagens/Carometro/geral/imgSaraBarbosa.jpg"
+                        "Nome": "Caio Amiune",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/geral/Caio%28Geral%29.jpg",
+                        "linkedin":"https://www.linkedin.com/in/caio-amiune-95500628a/"
                     },
                     "2": {
-                        "Nome": "Tiago Barbosa",
-                        "img": "./assets/imagens/Carometro/geral/imgTiago.jpg"
+                        "Nome": "Guilherme Lourenzi",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/geral/Gui%28Geral%29.jpg",                    
+                        "linkedin": "https://www.linkedin.com/in/guilhermelourenzi/"
                     }
                 },
                 "analistas": {}
@@ -182,147 +20,113 @@
             "comercial": {
                 "coordenacao": {
                     "1": {
-                        "Nome": "Clarisse",
-                        "img": "./assets/imagens/Carometro/comercial/imgClarisse.jpg"
-                    },
-                    "2": {
-                        "Nome": "Lucas",
-                        "img": "./assets/imagens/Carometro/comercial/imgLucas.jpg"
+                        "Nome": "Yasmin Aguiar",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Yas-_Comercial_.jpg",
+                        "linkedin":"https://www.linkedin.com/in/ayasminaguiar/"
                     }
                 },
                 "analistas": {
                     "1": {
-                        "Nome": "Luis Otávio",
-                        "img": "./assets/imagens/Carometro/comercial/imgLuisOtavio.jpg"
+                        "Nome": "Matheus Mendes",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Mendes%28Comercial%29.jpg",
+                        "linkedin": "https://www.linkedin.com/in/matheusmendeslink/"
                     },
                     "2": {
-                        "Nome": "Pedro Dias",
-                        "img": "./assets/imagens/Carometro/comercial/imgPedroDias.jpg"
+                        "Nome": "João Neris",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Neris%20%28comercial%29_.jpg",
+                        "linkedin": "https://www.linkedin.com/in/jo%C3%A3o-pedro-neris-186b2b1b6/"
                     },
                     "3": {
-                        "Nome": "Pedro Müller",
-                        "img": "./assets/imagens/Carometro/comercial/imgPedroMuller.jpg"
+                        "Nome": "Clarisse Fuji",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Clarisse%28Comercial%29.jpg",
+                        "linkedin":"https://www.linkedin.com/in/clarisse-emi-fujii-37ba36357/"
+                    },
+                    "4": {
+                        "Nome": "Lucas Silva",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Lucas%28Comercial%29.jpg"
+                    },
+                    "5": {
+                        "Nome": "Isabela Ferreira",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/comercial/Isa%28Comercial%29.jpg",
+                        "linkeding": "https://www.linkedin.com/in/isabela-ferreira-4038b8240/"
                     }
                 }
             },
             "marketing": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "João Pedro",
-                        "img": "./assets/imagens/Carometro/marketing/imgJoao.jpg"
-                    },
-                    "2": {
-                        "Nome": "Luiz",
-                        "img": "./assets/imagens/Carometro/marketing/imgLuiz.jpg"
-                    },
-                    "3": {
-                        "Nome": "Murilo",
-                        "img": "./assets/imagens/Carometro/marketing/imgMurilo.jpg"
-                    }
-                },
+                "coordenacao": {},
                 "analistas": {
                     "1": {
-                        "Nome": "Agatha",
-                        "img": "./assets/imagens/Carometro/marketing/imgAgatha.jpg"
+                        "Nome": "Vitor",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/marketing/Victor-_Marketing_.jpg"
                     },
                     "2": {
-                        "Nome": "Hugo",
-                        "img": "./assets/imagens/Carometro/marketing/imgHugo.jpg"
+                        "Nome": "Murilo",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/marketing/Murilo%28Marketing%29.jpg"
                     },
                     "3": {
-                        "Nome": "Isabela",
-                        "img": "./assets/imagens/Carometro/marketing/imgIsabela.jpg"
-                    },
-                    "4": {
-                        "Nome": "Leonardo",
-                        "img": "./assets/imagens/Carometro/marketing/imgLeonardo.jpg"
-                    },
-                    "5": {
-                        "Nome": "Victor",
-                        "img": "./assets/imagens/Carometro/marketing/imgVictor.jpg"
+                        "Nome": "João Pedro",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/marketing/Jo%C3%A3o%20%28Marketing%29.jpg",
+                        "linkedin": "https://www.linkedin.com/in/jvianas/"
                     }
                 }
             },
             "redesECultura": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Laura",
-                        "img": "./assets/imagens/Carometro/redes/imgLaura.jpg"
-                    }
-                },
+                "coordenacao": {},
                 "analistas": {
                     "1": {
-                        "Nome": "Bruno",
-                        "img": "./assets/imagens/Carometro/redes/imgBruno.jpg"
+                        "Nome": "Amanda Freitas",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/redes/Amanda%28Redes%29.jpg",
+                        "linkedin": "https://www.linkedin.com/in/amanda-de-freitas-oliveira-02aa54337/"
                     },
                     "2": {
-                        "Nome": "Ezequiel",
-                        "img": "./assets/imagens/Carometro/redes/imgEzequiel.jpg"
+                        "Nome": "Guilherme Tonetti",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/redes/Gui%20Tonetti%28Redes%29.jpg"
                     },
                     "3": {
-                        "Nome": "Isabella Carvalho",
-                        "img": "./assets/imagens/Carometro/redes/imgIsabelaCarvalho.jpg"
+                        "Nome": "Luiz Gustavo",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/redes/Luiz%20Gustavo%28Redes%29.jpg",
+                        "linkedin": "https://www.linkedin.com/in/luiz-gustavo-mesquita-2075aa2a5/"
                     },
                     "4": {
-                        "Nome": "João Pedro",
-                        "img": "./assets/imagens/Carometro/redes/imgPerfeitinha.jpg"
+                        "Nome": "Sara Gomes",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/redes/Sara-_Redes_.jpg",
+                        "linkedin": "https://www.linkedin.com/in/sara-gomes-de-oliveira/"
                     },
                     "5": {
-                        "Nome": "Maria Luiza",
-                        "img": "./assets/imagens/Carometro/redes/imgMaria.jpg"
+                        "Nome": "Tiago Barbosa",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/redes/Tiago%20%28Redes%29.jpg",
+                        "linkeding": "https://www.linkedin.com/in/tiago-de-lucas-barbosa/"
                     },
                     "6": {
-                        "Nome": "Pedro Mendes",
-                        "img": "./assets/imagens/Carometro/redes/imgPedroMendes.jpg"
+                        "Nome": "Laura",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgLaura.jpg",
+                        "linkedin": "https://www.linkedin.com/in/laura-oliveira-8816062aa/"
                     }
                 }
             },
             "infraestrutura": {
                 "coordenacao": {
                     "1": {
-                        "Nome": "João Paulo",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgJota.jpg"
+                        "Nome": "Guilherme Dau",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/infra/Dau%20%28Infra%29.jpg",
+                        "linkedin": "https://www.linkedin.com/in/guilherme-dau-de-lima-78639a26b/"
                     }
                 },
                 "analistas": {
                     "1": {
-                        "Nome": "João Marcos",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgJoaoMarcos.jpg"
+                        "Nome": "Paulo",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/infra/Paulo_Infra_.jpg"
                     },
                     "2": {
-                        "Nome": "Kauan",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgKauan.jpg"
+                        "Nome": "Cauane",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/infra/Cauane%20%28Infra%29.jpg"
                     },
                     "3": {
-                        "Nome": "Nicolas",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgNicolas.jpg"
-                    },
-                    "4": {
-                        "Nome": "Rian",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgRian.jpg"
-                    },
-                    "5": {
-                        "Nome": "Sara Magrini",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgSara.jpg"
-                    },
-                    "6": {
-                        "Nome": "Sarah de Almeida",
-                        "img": "./assets/imagens/Carometro/infraestrutura/imgSarah.jpg"
+                        "Nome": "João Paulo",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2025/infra/JP%20%28Infra%29_.jpg",
+                        "linkedin": "https://www.linkedin.com/in/joao-paulo-benevides/"
                     }
                 }
-            },
-            "financeiro": {
-                "coordenacao": {
-                    "1": {
-                        "Nome": "Gustavo",
-                        "img": "./assets/imagens/Carometro/financeiro/imgGustavo.png"
-                    },
-                    "2": {
-                        "Nome": "João Paulo",
-                        "img": "./assets/imagens/Carometro/financeiro/imgJota.jpg"
-                    }
-                },
-                "analistas": {}
             }
         }]
     }

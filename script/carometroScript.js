@@ -197,6 +197,7 @@ function criarCardPessoa(pessoa) {
     imagem.src = pessoa.img || "./assets/imagens/foto-padrao.png";
     imagem.alt = pessoa.Nome;
     imagem.loading = "lazy"
+
     imagem.onerror = function() {
         this.onerror = null;
         this.src = "./assets/imagens/foto-padrao.png";
@@ -212,6 +213,17 @@ function criarCardPessoa(pessoa) {
 
     divInfo.appendChild(labelNome);
     card.append(divFoto, divInfo);
+
+    if (pessoa.linkedin && pessoa.linkedin.trim() !== "") {
+        card.addEventListener("click", () => {
+            window.open(pessoa.linkedin, "_blank", "noopener,noreferrer");
+        });
+
+        card.style.cursor = "pointer";
+    } else {
+        card.style.cursor = "default";
+        card.disabled = true;
+    }
 
     return card;
 }

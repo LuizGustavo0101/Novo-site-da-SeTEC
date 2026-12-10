@@ -6,11 +6,13 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "Sara Gomes",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/geral/imgSaraBarbosa.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/geral/imgSaraBarbosa.jpg",
+                        "linkedin": "https://www.linkedin.com/in/sara-gomes-de-oliveira/"
                     },
                     "2": {
                         "Nome": "Tiago Barbosa",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/geral/imgTiago.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/geral/imgTiago.jpg",
+                        "linkedin": "https://www.linkedin.com/in/tiago-de-lucas-barbosa/"
                     }
                 },
                 "analistas": {}
@@ -19,7 +21,8 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "Clarisse",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgClarisse.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgClarisse.jpg",
+                        "linkedin":"https://www.linkedin.com/in/clarisse-emi-fujii-37ba36357/"
                     },
                     "2": {
                         "Nome": "Lucas",
@@ -33,11 +36,13 @@
                     },
                     "2": {
                         "Nome": "Pedro Dias",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgPedroDias.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgPedroDias.jpg",
+                        "linkedin":"https://www.linkedin.com/in/pedro-henrique-martins-dias-3b7943376/"
                     },
                     "3": {
                         "Nome": "Pedro Müller",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgPedroMuller.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgPedroMuller.jpg",
+                        "linkedin": "https://www.linkedin.com/in/pedro-m%C3%BCller-9574033b5/"
                     }
                 }
             },
@@ -45,11 +50,13 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "João Pedro",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgJoao.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgJoao.jpg",
+                        "linkedin": "https://www.linkedin.com/in/jvianas/"
                     },
                     "2": {
                         "Nome": "Luiz",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgLuiz.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgLuiz.jpg",
+                        "linkedin": "https://www.linkedin.com/in/luiz-gustavo-mesquita-2075aa2a5/"
                     },
                     "3": {
                         "Nome": "Murilo",
@@ -63,11 +70,13 @@
                     },
                     "2": {
                         "Nome": "Hugo",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgHugo.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgHugo.jpg",
+                        "linkedin": "https://www.linkedin.com/in/hugo-nunes-488a2037b/"
                     },
                     "3": {
                         "Nome": "Isabela",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgIsabela.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/marketing/imgIsabela.jpg",
+                        "linkedin": "https://www.linkedin.com/in/isabela-ferreira-4038b8240/"
                     },
                     "4": {
                         "Nome": "Leonardo",
@@ -83,7 +92,8 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "Laura",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgLaura.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgLaura.jpg",
+                        "linkedin": "https://www.linkedin.com/in/laura-oliveira-8816062aa/"
                     }
                 },
                 "analistas": {
@@ -97,19 +107,23 @@
                     },
                     "3": {
                         "Nome": "Isabella Carvalho",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgIsabelaCarvalho.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgIsabelaCarvalho.jpg",
+                        "linkedin": "https://www.linkedin.com/in/isabella-de-carvalho-043767375/"
                     },
                     "4": {
                         "Nome": "João Pedro",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgPerfeitinha.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgPerfeitinha.jpg",
+                        "linkedin": "https://www.linkedin.com/in/joaoaanjos/"
                     },
                     "5": {
                         "Nome": "Maria Luiza",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgMaria.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgMaria.jpg",
+                        "linkedin": "https://www.linkedin.com/in/maria-luiza-mendes-b382aa323/"
                     },
                     "6": {
                         "Nome": "Pedro Mendes",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgPedroMendes.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/redes/imgPedroMendes.jpg",
+                        "linkedin": "https://www.linkedin.com/in/pedro-mendes-134ba4349/"
                     }
                 }
             },
@@ -117,7 +131,8 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "João Paulo",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgJota.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgJota.jpg",
+                        "linkedin": "https://www.linkedin.com/in/joao-paulo-benevides/"
                     }
                 },
                 "analistas": {
@@ -126,8 +141,9 @@
                         "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgJoaoMarcos.jpg"
                     },
                     "2": {
-                        "Nome": "Kauan",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgKauan.jpg"
+                        "Nome": "Kauan Oliveira",
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgKauan.jpg",
+                        "linkedin": "https://www.linkedin.com/in/kauan-oliveira-83a1b42bb/"
                     },
                     "3": {
                         "Nome": "Nicolas",
@@ -135,7 +151,8 @@
                     },
                     "4": {
                         "Nome": "Rian",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgRian.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/infraestrutura/imgRian.jpg",
+                        "linkedin": "https://www.linkedin.com/in/riancesaros/"
                     },
                     "5": {
                         "Nome": "Sara Magrini",
@@ -151,11 +168,13 @@
                 "coordenacao": {
                     "1": {
                         "Nome": "Gustavo",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/financeiro/imgGustavo.png"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/financeiro/imgGustavo.png",
+                        "linkedin": "https://www.linkedin.com/in/gustavomenegazzo/"
                     },
                     "2": {
                         "Nome": "João Paulo",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/financeiro/imgJota.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/financeiro/imgJota.jpg",
+                        "linkedin": "https://www.linkedin.com/in/joao-paulo-benevides/"
                     }
                 },
                 "analistas": {}
