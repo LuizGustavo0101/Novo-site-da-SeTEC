@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://setecpoliusp.vercel.app/sitemap.xml
+Sitemap: https://setecpoliusp-two.vercel.app/sitemap.xml
