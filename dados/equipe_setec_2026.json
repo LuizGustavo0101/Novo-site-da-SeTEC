@@ -32,7 +32,8 @@
                 "analistas": {
                     "1": {
                         "Nome": "Luis Otávio",
-                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgLuisOtavio.jpg"
+                        "img": "https://kuusd65orasjele9.public.blob.vercel-storage.com/carometro/2026/comercial/imgLuisOtavio.jpg",
+                        "linkedin":"https://www.linkedin.com/in/luis-otávio-santos-b504a63a6/"
                     },
                     "2": {
                         "Nome": "Pedro Dias",
