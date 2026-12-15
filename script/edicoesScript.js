@@ -125,20 +125,26 @@ async function iniciarPagina() {
         { nome: "FCTH", area: "Engenharia Hidráulica", logo: "../assets/imagens/FCTH_logo.jpg", link: "https://www.fcth.br/" },
         { nome: "IEME", area: "Estruturas e Desenvolvimento Urbano", logo: "../assets/imagens/IEME_logo.jpg", link: "https://iemebrasil.com.br/" },
         { nome: "O.L.G", area: "Estruturas e Infraestrutura Viária", logo: "../assets/imagens/OLG_logo.jpg", link: "https://www.olg-engenharia.com/" },
-        { nome: "Ecourbis", area: "", logo: "", link: "" },
-        { nome: "Vital Engenharia", area: "", logo: "", link: "" },
-        { nome: "Jerônimo da Veiga", area: "", logo: "", link: "" },
-        { nome: "ABECE", area: "", logo: "", link: "" },
-        { nome: "IBEE", area: "", logo: "", link: "" },
-        { nome: "Enfil", area: "", logo: "", link: "" },
-        { nome: "Tenda", area: "", logo: "", link: "" },
-        { nome: "MRV", area: "", logo: "", link: "" },
-        { nome: "Pacaembu Construtora", area: "", logo: "", link: "" },
-        { nome: "Milplan", area: "", logo: "", link: "" },
-        { nome: "Construide", area: "", logo: "", link: "" },
-        { nome: "Plaenge", area: "", logo: "", link: "" },
-        { nome: "Plaenge", area: "", logo: "", link: "" },
-        { nome: "Plaenge", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "Saneamento e Gestão de Resíduos", logo: "../assets/imagens/ECOURBIS_logo.webp", link: "https://www.ecourbis.com.br/" },
+        { nome: "Vital Engenharia", area: "Engenharia Ambiental e Gestão de Resíduos", logo: "../assets/imagens/vital_logo.png", link: "https://www.vitalambiental.com.br/" },
+        { nome: "Jerônimo da Veiga", area: "Incorporação e Construção Imobiliária", logo: "../assets/imagens/jeronimo_logo.jpg", link: "https://jeronimodaveiga.com.br/" },
+        { nome: "ABECE", area: "Engenharia Estrutural", logo: "../assets/imagens/abece_logo.jpg", link: "https://site.abece.com.br/" },
+        { nome: "IBEE", area: "Engenharia Estrutural", logo: "../assets/imagens/ibee_logo.webp", link: "https://ibee.tec.br/" },
+        { nome: "Enfil", area: "Engenharia Ambiental e Saneamento", logo: "../assets/imagens/enfil_logo.png", link: "https://enfil.com.br/pt/principal/" },
+        { nome: "Tenda", area: "Construção Civil e Habitação Popular", logo: "../assets/imagens/tenda_logo.png", link: "https://tenda.com/" },
+        { nome: "MRV", area: "Construção Civil e Incorporação Imobiliária", logo: "../assets/imagens/mrv_logo.png", link: "https://www.mrv.com.br/" },
+        { nome: "Pacaembu Construtora", area: "Construção Civil e Habitação Popular", logo: "../assets/imagens/pacaembu_logo.png", link: "https://pacaembu.com/" },
+        { nome: "Milplan", area: "Engenharia e Montagem Industrial", logo: "../assets/imagens/milplan_logo.png", link: "https://milplan.com.br/" },
+        { nome: "Construide", area: "Voluntariado em construção de moradias", logo: "../assets/imagens/contruide_logo.avif", link: "https://www.construide.org/" },
+        { nome: "Acciona", area: "Infraestrutura, Energia e Construção", logo: "../assets/imagens/acciona_logo.png", link: "https://www.acciona.com.br/" },
+        { nome: "BTC", area: "Negócios, Finanças, Pricing e Modelagem", logo: "../assets/imagens/BTC_logo.png", link: "https://www.btcompany.com.br/" },
+        { nome: "Gerdau", area: "Siderurgia e Produção de Aço", logo: "../assets/imagens/gerdau_logo.jpg", link: "https://www2.gerdau.com.br/" },
+        { nome: "TPF", area: "Engenharia Consultiva e Infraestrutura", logo: "../assets/imagens/tpf_logo.png", link: "https://www.tpfengenharia.com.br/" },
+        { nome: "Mecalor", area: "Engenharia Térmica e Refrigeração Industrial", logo: "../assets/imagens/mecalor_logo.jpg", link: "https://www.mecalor.com/" },
+        { nome: "Arteris", area: "Concessões Rodoviárias e Infraestrutura", logo: "../assets/imagens/arteris_logo.png", link: "https://www.arteris.com.br/" },
+        { nome: "Plaenge", area: "Construção Civil e Incorporação Imobiliária", logo: "../assets/imagens/plaenge_logo.png", link: "https://www.plaenge.com.br/" },
+        { nome: "Racional", area: "Engenharia e Construção de Edificações", logo: "../assets/imagens/racional_logo.png", link: "https://racional.com/" },
+        { nome: "ROHR", area: "Andaimes, Fôrmas e Escoramentos", logo: "../assets/imagens/rohr_logo.png", link: "https://rohr.com.br/" },
     ];
 
     const container = document.getElementById("containerEmpresas");
@@ -173,6 +179,12 @@ async function iniciarPagina() {
 
             <div class="indicadoresEmpresas">
                 <span class="indicadorEmpresa ativo"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
                 <span class="indicadorEmpresa"></span>
                 <span class="indicadorEmpresa"></span>
             </div>

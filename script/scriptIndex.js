@@ -64,6 +64,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 <span class="indicadorEmpresa ativo"></span>
                 <span class="indicadorEmpresa"></span>
                 <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
+                <span class="indicadorEmpresa"></span>
             </div>
 
             <button class="botaoEmpresa proximaEmpresa" aria-label="Próximas empresas">
