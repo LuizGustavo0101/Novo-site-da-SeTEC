@@ -125,7 +125,13 @@ async function iniciarPagina() {
         { nome: "FCTH", area: "Engenharia Hidráulica", logo: "../assets/imagens/FCTH_logo.jpg", link: "https://www.fcth.br/" },
         { nome: "IEME", area: "Estruturas e Desenvolvimento Urbano", logo: "../assets/imagens/IEME_logo.jpg", link: "https://iemebrasil.com.br/" },
         { nome: "O.L.G", area: "Estruturas e Infraestrutura Viária", logo: "../assets/imagens/OLG_logo.jpg", link: "https://www.olg-engenharia.com/" },
-        { nome: "Ecourbis", area: "", logo: "", link: "" }
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" },
     ];
 
     const container = document.getElementById("containerEmpresas");
