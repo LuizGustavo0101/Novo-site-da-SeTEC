@@ -1096,10 +1096,11 @@ header #hamburguerMenu .menu > div > div button:hover {
   max-width: 600px;
 }
 #sec7 .ultimaEdicao .imagensEdicoes {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 300px));
   gap: 20px;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1, #sec7 .ultimaEdicao .imagensEdicoes .card2, #sec7 .ultimaEdicao .imagensEdicoes .card3 {
+#sec7 .ultimaEdicao .imagensEdicoes .card {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1114,7 +1115,7 @@ header #hamburguerMenu .menu > div > div button:hover {
   justify-content: flex-end;
   align-items: stretch;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1 .container, #sec7 .ultimaEdicao .imagensEdicoes .card2 .container, #sec7 .ultimaEdicao .imagensEdicoes .card3 .container {
+#sec7 .ultimaEdicao .imagensEdicoes .card .container {
   display: flex;
   width: 100%;
   justify-content: space-between;
@@ -1123,12 +1124,12 @@ header #hamburguerMenu .menu > div > div button:hover {
   margin: 0;
   padding: 0;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1 .container h2, #sec7 .ultimaEdicao .imagensEdicoes .card2 .container h2, #sec7 .ultimaEdicao .imagensEdicoes .card3 .container h2 {
+#sec7 .ultimaEdicao .imagensEdicoes .card .container h2 {
   font-size: 20px;
   color: white;
   margin: 0;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1 .container button, #sec7 .ultimaEdicao .imagensEdicoes .card2 .container button, #sec7 .ultimaEdicao .imagensEdicoes .card3 .container button {
+#sec7 .ultimaEdicao .imagensEdicoes .card .container button {
   flex-shrink: 0;
   width: 25px;
   height: 25px;
@@ -1141,11 +1142,11 @@ header #hamburguerMenu .menu > div > div button:hover {
   justify-content: center;
   cursor: pointer;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1 .container button:hover, #sec7 .ultimaEdicao .imagensEdicoes .card2 .container button:hover, #sec7 .ultimaEdicao .imagensEdicoes .card3 .container button:hover {
+#sec7 .ultimaEdicao .imagensEdicoes .card .container button:hover {
   transform: scale(1.1);
   transition: 0.3s;
 }
-#sec7 .ultimaEdicao .imagensEdicoes .card1 .container button img, #sec7 .ultimaEdicao .imagensEdicoes .card2 .container button img, #sec7 .ultimaEdicao .imagensEdicoes .card3 .container button img {
+#sec7 .ultimaEdicao .imagensEdicoes .card .container button img {
   width: 10px;
 }
 #sec7 .ultimaEdicao .imagensEdicoes .card1 {
@@ -1476,7 +1477,7 @@ footer .rodape .container2 label {
     padding: 0px 0px 0px 7rem;
   }
 }
-@media (max-width: 425px) {
+@media (max-width: 600px) {
   header #logoHeader {
     margin: 0px auto;
   }
@@ -1528,14 +1529,16 @@ footer .rodape .container2 label {
   #sec6 .empresas .container .grid-empresas {
     grid-template-columns: 1fr;
   }
-  #sec7 .ultimaEdicao {
-    padding: 0px 0px 6rem 40px;
-  }
   #sec7 .ultimaEdicao .imagensEdicoes {
     flex-direction: column;
     padding-right: 30px;
   }
   #sec8 .fazerParte {
     padding: 0px 0px 0px 2rem;
+  }
+}
+@media (max-width: 425px) {
+  #sec7 .ultimaEdicao .imagensEdicoes .card {
+    max-width: 60%;
   }
 }/*# sourceMappingURL=styles.css.map */

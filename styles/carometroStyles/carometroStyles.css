@@ -416,7 +416,7 @@ header #hamburguerMenu .menu > div > div button:hover {
 }
 #section1 #titulo .voltar {
   background-color: #3a1367;
-  padding: 2rem 0rem 0px 11rem;
+  padding: 2rem 7rem 10px 11rem;
 }
 #section1 #titulo .voltar a {
   color: #F4ECFA;
@@ -832,7 +832,7 @@ footer .rodape .container2 label {
   header #conteudoHeader button {
     margin: 0;
   }
-  #section1 #titulo .containerTitulo {
+  #section1 #titulo .containerTitulo, #section1 #titulo .voltar {
     padding: 1rem 7rem 20px 4rem;
   }
   #section1 #seletorGestao .seletorAnos {

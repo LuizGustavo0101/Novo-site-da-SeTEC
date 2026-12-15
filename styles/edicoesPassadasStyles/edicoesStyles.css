@@ -410,7 +410,10 @@ header #hamburguerMenu .menu > div > div button:hover {
   background: #f4ecfa;
 }
 #paginaEdicoes .voltar {
-  padding: 3rem 0rem 0px 11rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0px 0px 0px;
 }
 @media (max-width: 768px) {
   #paginaEdicoes .voltar {

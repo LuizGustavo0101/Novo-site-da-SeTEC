@@ -494,7 +494,7 @@ header {
 
         .voltar{
             background-color: $roxoPoucoEscuro;
-            padding: 2rem 0rem 0px 11rem;
+            padding: 2rem $espacamentoPadraoDireita 10px $espacamentoPadraoEsquerda;
 
             a{
                 color: #F4ECFA;
@@ -962,7 +962,7 @@ footer {
 
     #section1{
         #titulo{
-            .containerTitulo{
+            .containerTitulo, .voltar{
                 padding: 1rem $espacamentoPadraoDireita 20px calc($espacamentoPadraoEsquerda - 7rem);
             }
         }

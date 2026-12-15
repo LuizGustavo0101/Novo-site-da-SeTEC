@@ -1232,10 +1232,11 @@ header {
 
         
         .imagensEdicoes {
-            display: flex;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 300px));
             gap: 20px;
 
-            .card1, .card2, .card3 {
+            .card{
                 background-size: cover;
                 background-position: center;
                 background-repeat: no-repeat;
@@ -1698,7 +1699,7 @@ footer {
     }
 }
 
-@media (max-width:425px) {
+@media (max-width:600px) {
     header{
         #logoHeader{
             margin: 0px auto;
@@ -1790,8 +1791,6 @@ footer {
 
     #sec7{
         .ultimaEdicao{
-            padding: 0px 0px 6rem 40px;
-
             .imagensEdicoes{
                 flex-direction: column;
                 padding-right: 30px;
@@ -1802,6 +1801,18 @@ footer {
     #sec8{
         .fazerParte{
             padding: 0px 0px 0px calc($espacamentoPadraoEsquerda - 8rem);
+        }
+    }
+}
+
+@media (max-width:425px) {
+    #sec7{
+        .ultimaEdicao{
+            .imagensEdicoes{
+                .card{
+                    max-width: 60%;
+                }
+            }
         }
     }
 }
