@@ -4,6 +4,7 @@
       "id": "XVI",
       "ano": 2026,
       "titulo": "SeTEC XVI",
+      "descricao": "Pontes de Conhecimento: Integrando Pessoas, Ideias e o Futuro na Engenharia Civil",
       "capa": {
         "url": "./assets/imagens/capa_XVI.JPG",
         "alt": "Fotografia de destaque da SeTEC XVI"
@@ -169,6 +170,7 @@
       "id": "XV",
       "ano": 2025,
       "titulo": "SeTEC XV",
+      "descricao": "Infraestrutura sustentável e resiliente: caminhos para a mitigação das emergências climáticas",
       "capa": {
         "url": "./assets/imagens/capa_XV.jpg",
         "alt": "Fotografia de destaque da SeTEC XV"
@@ -190,6 +192,7 @@
       "id": "XIV",
       "ano": 2024,
       "titulo": "SeTEC XIV",
+      "descricao": "Pluralidade na engenharia civi",
       "capa": {
         "url": "./assets/imagens/capa_XIV.JPG",
         "alt": "Fotografia de destaque da SeTEC XIV"
