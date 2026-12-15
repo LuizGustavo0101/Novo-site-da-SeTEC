@@ -4,7 +4,6 @@
       "id": "XVI",
       "ano": 2026,
       "titulo": "SeTEC XVI",
-      "descricao": "Uma edição inesquecível!",
       "capa": {
         "url": "./assets/imagens/capa_XVI.JPG",
         "alt": "Fotografia de destaque da SeTEC XVI"
@@ -170,7 +169,6 @@
       "id": "XV",
       "ano": 2025,
       "titulo": "SeTEC XV",
-      "descricao": "Uma edição inesquecível!",
       "capa": {
         "url": "./assets/imagens/capa_XV.jpg",
         "alt": "Fotografia de destaque da SeTEC XV"
@@ -192,7 +190,6 @@
       "id": "XIV",
       "ano": 2024,
       "titulo": "SeTEC XIV",
-      "descricao": "Uma edição inesquecível!",
       "capa": {
         "url": "./assets/imagens/capa_XIV.JPG",
         "alt": "Fotografia de destaque da SeTEC XIV"
