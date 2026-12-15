@@ -124,7 +124,8 @@ async function iniciarPagina() {
         { nome: "TETO", area: "Voluntariado em construção de moradias", logo: "../assets/imagens/TETO_logo.png", link: "https://br.techo.org/" },
         { nome: "FCTH", area: "Engenharia Hidráulica", logo: "../assets/imagens/FCTH_logo.jpg", link: "https://www.fcth.br/" },
         { nome: "IEME", area: "Estruturas e Desenvolvimento Urbano", logo: "../assets/imagens/IEME_logo.jpg", link: "https://iemebrasil.com.br/" },
-        { nome: "O.L.G", area: "Estruturas e Infraestrutura Viária", logo: "../assets/imagens/OLG_logo.jpg", link: "https://www.olg-engenharia.com/" }
+        { nome: "O.L.G", area: "Estruturas e Infraestrutura Viária", logo: "../assets/imagens/OLG_logo.jpg", link: "https://www.olg-engenharia.com/" },
+        { nome: "Ecourbis", area: "", logo: "", link: "" }
     ];
 
     const container = document.getElementById("containerEmpresas");
